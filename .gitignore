@@ -1,0 +1,17 @@
+.env
+.env.*
+*.key
+*.pem
+*.log
+.DS_Store
+node_modules/
+# also when it is a link to a shared folder: a link the Pages build cannot follow stops the site from deploying
+node_modules
+work/
+private/
+outputs/
+
+# Ignore desktop-generated vendor copies.
+vendor/**/* [0-9]*
+
+!/development/work/
